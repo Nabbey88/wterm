@@ -22,7 +22,7 @@
     "postcss": "^8.5.9",
     "react": "19.2.5",
     "react-dom": "19.2.5",
-    "ws": "^8.18.2",
+    "ws": "^8.23.0",
     "tailwindcss": "^4.2.2"
   },
   "devDependencies": {
